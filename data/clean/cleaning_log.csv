@@ -1,0 +1,15 @@
+step,detail
+load,9800 rows x 18 columns
+text,customer_name: standardised 341 values
+text,state: standardised 10 values
+text,product_name: standardised 4540 values
+types,order_date: converted to datetime (5841 unparseable)
+types,ship_date: converted to datetime (5985 unparseable)
+types,postal_code kept as 5-digit text
+missing,dropped column ship_date (61% missing)
+missing,order_date: 5841 blank dates left as NaT (review manually)
+missing,postal_code: filled 11 blanks with 'Unknown'
+duplicates,removed 0 identical rows
+duplicates,removed 8 repeated order_id + product_id lines
+validate,sales: 0 impossible values
+outliers,"sales: 1145 outside [-272.56, 500.23] (flagged + capped copy)"
